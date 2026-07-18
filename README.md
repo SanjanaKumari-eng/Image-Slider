@@ -4,6 +4,6 @@ Click below to watch the project demo.
 
 [▶️ Watch Demo](
 
-Uploading Screen Recording 2026-07-18 112743.mp4…
+https://github.com/user-attachments/assets/f9971d76-65b8-40ad-9800-f2420e63d799
 
 )
